@@ -1,0 +1,31 @@
+===== SUPERMARKET BILLING SYSTEM =====
+Enter number of products (1-20): 3
+
+Product 1
+Enter product name (one word): Rice
+Enter unit price: 1500
+Enter quantity: 2
+
+Product 2
+Enter product name (one word): Oil
+Enter unit price: 1800
+Enter quantity: 1
+
+Product 3
+Enter product name (one word): Sugar
+Enter unit price: 400
+Enter quantity: 1
+
+=========== SUPERMARKET BILL ===========
+No.  Product                 Price    Qty       Amount
+--------------------------------------------------------
+1    Rice                 1500.00      2      3000.00
+2    Oil                  1800.00      1      1800.00
+3    Sugar                 400.00      1       400.00
+--------------------------------------------------------
+Subtotal       : Rs. 5200.00
+Discount (5%)  : Rs. 260.00
+Amount to Pay  : Rs. 4940.00
+========================================
+
+Bill saved to supermarket_bill.txt successfully.
